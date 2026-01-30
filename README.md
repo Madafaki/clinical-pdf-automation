@@ -1,5 +1,7 @@
 # Automated Clinical Triage System 
 
+![Clinical Triage Dashboard](assets/demo_excel.png)
+
 **Biomedical Data Pipeline | OCR & Risk Detection**
 
 A Python-based automation tool designed to process unstructured medical records (PDFs), extract clinical metrics, and identify high-risk patients in real-time.
