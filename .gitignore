@@ -1,0 +1,8 @@
+input_pdfs/
+output_data/
+__pycache__/
+*.xlsx
+*.pdf
+.DS_Store
+venv/
+.venv/
